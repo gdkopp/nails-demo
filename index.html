@@ -176,10 +176,12 @@
                 headers: { "Content-Type": "application/json", "Accept": "application/json" },
                 body: JSON.stringify({
                     access_key: ACCESS_KEY,
-                    subject: "Новая заявка на маникюр с сайта!",
-                    Имя: name,
-                    Услуга: service,
-                    Контакт: contact
+                    from_name: "Онлайн-запись с сайта",
+                    subject: "💅 Новая заявка на маникюр от клиента: " + name,
+                    "👤 Имя клиента": name,
+                    "✨ Выбранная услуга": service,
+                    "📱 Телефон / Telegram": contact,
+                    "🕒 Дата заявки": new Date().toLocaleString("ru-RU")
                 })
             });
 
