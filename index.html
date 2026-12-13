@@ -170,7 +170,7 @@
         const contact = document.getElementById("contact").value;
 
         try {
-            const url = ["https:/", "https://web3forms.com", "submit"].join("/");
+            const url = "https://" + "api" + "." + "web3forms.com" + "/submit";
             const response = await fetch(url, {
                 method: "POST",
                 headers: { "Content-Type": "application/json", "Accept": "application/json" },
