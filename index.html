@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Студия маникюра | Запись онлайн</title>
+    <style>
+        :root {
+            --bg: #fdf8f9;
+            --card: #ffffff;
+            --primary: #d65a7a;
+            --primary-hover: #b84462;
+            --text: #2b2628;
+            --muted: #6e6568;
+            --border: #f0e1e5;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { background-color: var(--bg); color: var(--text); line-height: 1.5; }
+        .container { max-width: 680px; margin: 0 auto; padding: 24px 16px 60px; }
+        
+        /* Шапка */
+        header { text-align: center; padding: 32px 20px; background: var(--card); border-radius: 20px; box-shadow: 0 4px 20px rgba(214, 90, 122, 0.08); margin-bottom: 24px; }
+        .badge { display: inline-block; background: #fce8ed; color: var(--primary); font-size: 13px; font-weight: 600; padding: 4px 12px; border-radius: 20px; margin-bottom: 12px; }
+        h1 { font-size: 28px; margin-bottom: 10px; }
+        .subtitle { color: var(--muted); font-size: 15px; margin-bottom: 20px; }
+        .btn { display: inline-block; background: var(--primary); color: #fff; text-decoration: none; padding: 14px 28px; border-radius: 12px; font-weight: 600; font-size: 16px; border: none; cursor: pointer; transition: 0.2s; width: 100%; max-width: 300px; }
+        .btn:hover { background: var(--primary-hover); }
+
+        /* Секции */
+        section { background: var(--card); border-radius: 20px; padding: 24px 20px; margin-bottom: 20px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03); }
+        h2 { font-size: 20px; margin-bottom: 16px; }
+
+        /* Прайс */
+        .price-item { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--border); }
+        .price-item:last-child { border-bottom: none; }
+        .price-name { font-weight: 500; }
+        .price-desc { font-size: 13px; color: var(--muted); }
+        .price-cost { font-weight: 700; color: var(--primary); white-space: nowrap; margin-left: 12px; }
+
+        /* Преимущества */
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        .feature { background: var(--bg); padding: 14px; border-radius: 14px; font-size: 14px; }
+        .feature strong { display: block; margin-bottom: 4px; color: var(--text); }
+
+        /* Форма */
+        .form-group { margin-bottom: 14px; }
+        label { display: block; font-size: 14px; font-weight: 500; margin-bottom: 6px; }
+        input, select { width: 100%; padding: 12px 14px; border: 1px solid #ddd; border-radius: 10px; font-size: 15px; outline: none; }
+        input:focus, select:focus { border-color: var(--primary); }
+        .status { margin-top: 12px; font-size: 14px; font-weight: 500; text-align: center; }
+
+        /* Контакты */
+        .contacts { text-align: center; font-size: 14px; color: var(--muted); }
+        .contacts a { color: var(--primary); text-decoration: none; font-weight: 600; }
+
+        @media (max-width: 480px) {
+            .grid { grid-template-columns: 1fr; }
+            h1 { font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <span class="badge">✨ Стерильно • Уютно • С гарантией</span>
+        <h1>Маникюр и педикюр в 5 минутах от метро</h1>
+        <p class="subtitle">Аккуратное покрытие под кутикулу, укрепление и дизайн любой сложности. Работаю на премиум-материалах.</p>
+        <a href="#booking" class="btn">Записаться онлайн</a>
+    </header>
+
+    <section>
+        <h2>💅 Прайс-лист на услуги</h2>
+        <div class="price-item">
+            <div>
+                <div class="price-name">Комбинированный маникюр</div>
+                <div class="price-desc">Без покрытия, уход за кутикулой и маслом</div>
+            </div>
+            <div class="price-cost">1 200 ₽</div>
+        </div>
+        <div class="price-item">
+            <div>
+                <div class="price-name">Маникюр + гель-лак + укрепление</div>
+                <div class="price-desc">Снятие старого покрытия в подарок</div>
+            </div>
+            <div class="price-cost">2 200 ₽</div>
+        </div>
+        <div class="price-item">
+            <div>
+                <div class="price-name">Наращивание ногтей</div>
+                <div class="price-desc">Любая длина и форма + однотонное покрытие</div>
+            </div>
+            <div class="price-cost">3 200 ₽</div>
+        </div>
+        <div class="price-item">
+            <div>
+                <div class="price-name">Смарт-педикюр с покрытием</div>
+                <div class="price-desc">Обработка стоп и пальчиков гель-лаком</div>
+            </div>
+            <div class="price-cost">2 600 ₽</div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Почему выбирают меня</h2>
+        <div class="grid">
+            <div class="feature">
+                <strong>🛡 100% стерильность</strong>
+                Инструменты проходят 3 этапа обработки, крафт-пакет вскрывается при вас.
+            </div>
+            <div class="feature">
+                <strong>⏱ Носка от 4 недель</strong>
+                Без отслоек и сколов — даю гарантию 7 дней на покрытие.
+            </div>
+            <div class="feature">
+                <strong>🎨 Более 200 оттенков</strong>
+                Огромная палитра цветов, втирок, страз и стемпинга.
+            </div>
+            <div class="feature">
+                <strong>☕️ Чай, кофе и фильмы</strong>
+                Уютная студия, удобное кресло и приятная атмосфера.
+            </div>
+        </div>
+    </section>
+
+    <section id="booking">
+        <h2>📅 Онлайн-запись</h2>
+        <form id="orderForm">
+            <div class="form-group">
+                <label>Ваше имя</label>
+                <input type="text" id="name" placeholder="Например: Анна" required>
+            </div>
+            <div class="form-group">
+                <label>Выберите услугу</label>
+                <select id="service">
+                    <option value="Маникюр + гель-лак (2 200 ₽)">Маникюр + гель-лак (2 200 ₽)</option>
+                    <option value="Комбинированный маникюр (1 200 ₽)">Комбинированный маникюр (1 200 ₽)</option>
+                    <option value="Наращивание ногтей (3 200 ₽)">Наращивание ногтей (3 200 ₽)</option>
+                    <option value="Смарт-педикюр (2 600 ₽)">Смарт-педикюр (2 600 ₽)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Телефон или Telegram для связи</label>
+                <input type="text" id="contact" placeholder="+7 (999) 000-00-00 или @username" required>
+            </div>
+            <div style="text-align: center;">
+                <button type="submit" class="btn">Отправить заявку</button>
+            </div>
+            <div class="status" id="statusText"></div>
+        </form>
+    </section>
+
+    <div class="contacts">
+        <p>📍 Адрес: ул. Примерная, д. 10, офис 24 | Ежедневно с 10:00 до 21:00</p>
+        <p style="margin-top: 6px;">Быстрая запись через бота: <a href="https://t.me" target="_blank">@твой_бот</a></p>
+    </div>
+</div>
+
+<script>
+    const ACCESS_KEY = "f0257a5b-ba5b-4eef-824a-40f372a5d04a";
+
+    document.getElementById("orderForm").addEventListener("submit", async function(e) {
+        e.preventDefault();
+        const status = document.getElementById("statusText");
+        status.style.color = "#6e6568";
+        status.textContent = "Отправка заявки...";
+
+        const name = document.getElementById("name").value;
+        const service = document.getElementById("service").value;
+        const contact = document.getElementById("contact").value;
+
+        try {
+            const url = ["https:/", "https://web3forms.com", "submit"].join("/");
+            const response = await fetch(url, {
+                method: "POST",
+                headers: { "Content-Type": "application/json", "Accept": "application/json" },
+                body: JSON.stringify({
+                    access_key: ACCESS_KEY,
+                    subject: "Новая заявка на маникюр с сайта!",
+                    Имя: name,
+                    Услуга: service,
+                    Контакт: contact
+                })
+            });
+
+            const result = await response.json();
+            if (result.success) {
+                status.style.color = "#2e7d32";
+                status.textContent = "✅ Заявка отправлена! Мастер скоро свяжется с вами.";
+                document.getElementById("orderForm").reset();
+            } else {
+                throw new Error("Ошибка");
+            }
+        } catch (err) {
+            status.style.color = "#c62828";
+            status.textContent = "❌ Ошибка отправки. Попробуйте ещё раз.";
+        }
+    });
+</script>
+
+</body>
+</html>
